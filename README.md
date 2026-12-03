@@ -5,9 +5,9 @@
 
 ## Firebase
 1. https://console.firebase.google.com/ でプロジェクトを作成（Spark、Analytics不要）。
-2. ウェブアプリを登録し、SDK設定オブジェクトを firebase-config.js の null と置換。
+2. Webアプリの設定と databaseURL は設定済み。
 3. Authentication > Sign-in method > 匿名 を有効化。
-4. Realtime Database をロックモードで作成。databaseURL を設定オブジェクトに含める。
+4. Realtime Database は作成済みのURLを使用。
 5. Rules タブに database.rules.json の内容を貼り付け公開。
 6. GitHub Pages でフォルダ内のファイルを公開。3人が別ブラウザでアクセスし、1人が作成、残り2人がコードで参加。
 
